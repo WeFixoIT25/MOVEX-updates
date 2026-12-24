@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "release_url": "https://github.com/WeFixoIT25/MOVEX/releases/tag/v1.1.0",
-  "release_notes": "Aggiunti avviso aggiornamenti nel pannello Amministrazione e verifica manuale. Gli aggiornamenti non vengono installati automaticamente."
+  "version": "1.2.0",
+  "release_url": "https://github.com/WeFixoIT25/MOVEX/releases/tag/v1.2.0",
+  "release_notes": "Prima di aggiornare, crea un backup e procurati una licenza MOVEX valida. Senza licenza il sistema passa in sola lettura. Novità: licenze offline, rinnovo senza riavvio e abilitazione delle postazioni da parte dell’amministratore."
 }
