@@ -1,5 +1,1 @@
-{
-  "version": "1.3.0",
-  "release_url": "https://github.com/WeFixoIT25/MOVEX/releases/tag/v1.3.0",
-  "release_notes": "Prima di aggiornare, salva database e file .lic. La prima verifica richiede Internet e associa la licenza al server aziendale. Rinnovi automatici, verifica giornaliera e fino a 15 giorni offline entro la scadenza del contratto."
-}
+{"version":"1.4.0","release_url":"https://github.com/WeFixoIT25/MOVEX/releases/tag/v1.4.0","release_notes":"Backup programmabili, diagnostica, controllo sessioni e protezione dei moduli. Prima di installare, salvare database, licenza e configurazione del servizio."}
