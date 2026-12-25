@@ -1,1 +1,1 @@
-{"version":"1.6.1","release_url":"https://github.com/WeFixoIT25/MOVEX/releases/tag/v1.6.1","release_notes":"Dalla 1.6.1 l’avviso di aggiornamento propone solo Installa. Restano attive la verifica della firma e la copia preventiva."}
+{"version":"1.7.0","release_url":"https://github.com/WeFixoIT25/MOVEX/releases/tag/v1.7.0","release_notes":"Barcode e QR da fotocamera o foto, lotti e avvisi di scadenza. Salva una copia esterna dei dati e della licenza prima di aggiornare. Migrazione SQLite alla versione 8."}
